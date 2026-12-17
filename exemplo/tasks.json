@@ -1,0 +1,25 @@
+{
+  "horizonDays": 14,
+  "tasks": [
+    {
+      "id": "WO-01",
+      "title": "Lubricate press bearings",
+      "asset": "Press P-01",
+      "priority": 4,
+      "dueInDays": -1,
+      "recurrenceDays": 7,
+      "estimatedMinutes": 45,
+      "skill": "Lube"
+    },
+    {
+      "id": "WO-02",
+      "title": "Inspect crane cables",
+      "asset": "Crane C-05",
+      "priority": 5,
+      "dueInDays": 1,
+      "recurrenceDays": 0,
+      "estimatedMinutes": 90,
+      "skill": "Insp"
+    }
+  ]
+}
