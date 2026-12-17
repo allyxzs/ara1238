@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="256" viewBox="0 0 860 256">
+<rect width="100%" height="100%" fill="#12061f"/>
+<text x="24" y="34" fill="#c084fc" font-family="system-ui" font-size="20" font-weight="bold">ARA 1238 · Planned minutes by skill (14 days)</text>
+<text x="24" y="74" fill="#f3e8ff" font-family="system-ui" font-size="15">Elec</text><rect x="170" y="56" width="560" height="24" rx="12" fill="#ffffff22"/><rect x="170" y="56" width="420.0" height="24" rx="12" fill="#c084fc"/><text x="742" y="74" fill="#f3e8ff" font-family="system-ui" font-size="15">180 min</text>
+<text x="24" y="118" fill="#f3e8ff" font-family="system-ui" font-size="15">Insp</text><rect x="170" y="100" width="560" height="24" rx="12" fill="#ffffff22"/><rect x="170" y="100" width="210.0" height="24" rx="12" fill="#c084fc"/><text x="742" y="118" fill="#f3e8ff" font-family="system-ui" font-size="15">90 min</text>
+<text x="24" y="162" fill="#f3e8ff" font-family="system-ui" font-size="15">Lube</text><rect x="170" y="144" width="560" height="24" rx="12" fill="#ffffff22"/><rect x="170" y="144" width="478.3" height="24" rx="12" fill="#c084fc"/><text x="742" y="162" fill="#f3e8ff" font-family="system-ui" font-size="15">205 min</text>
+<text x="24" y="206" fill="#f3e8ff" font-family="system-ui" font-size="15">Mech</text><rect x="170" y="188" width="560" height="24" rx="12" fill="#ffffff22"/><rect x="170" y="188" width="560.0" height="24" rx="12" fill="#c084fc"/><text x="742" y="206" fill="#f3e8ff" font-family="system-ui" font-size="15">240 min</text>
+</svg>
